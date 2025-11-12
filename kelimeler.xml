@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kelimeler>
+    <kelime>
+        <ipucu>Bilgisayarın beyni olarak bilinir.</ipucu>
+        <cevap>processor</cevap>
+    </kelime>
+    <kelime>
+        <ipucu>Dünyanın uydusu.</ipucu>
+        <cevap>ay</cevap>
+    </kelime>
+    <kelime>
+        <ipucu>Yılan logosuyla bilinen bir programlama dili.</ipucu>
+        <cevap>python</cevap>
+    </kelime>
+    <kelime>
+        <ipucu>Sıcak içilen kahverengi bir içecek.</ipucu>
+        <cevap>kahve</cevap>
+    </kelime>
+    <kelime>
+        <ipucu>Gökkuşağında genellikle ilk görülen renk.</ipucu>
+        <cevap>kırmızı</cevap>
+    </kelime>
+    <kelime>
+        <ipucu>Kış mevsiminde havadan düşen beyaz taneler.</ipucu>
+        <cevap>kar</cevap>
+    </kelime>
+    <kelime>
+        <ipucu>Denizlerin altında yaşayan sekiz kollu bir canlı.</ipucu>
+        <cevap>akrepbaligi</cevap>
+    </kelime>
+    <kelime>
+        <ipucu>Sabahları kahvaltıda sıkça içilen sıcak içecek.</ipucu>
+        <cevap>çay</cevap>
+    </kelime>
+    <kelime>
+        <ipucu>Yazın serinlemek için gidilen yer.</ipucu>
+        <cevap>deniz</cevap>
+    </kelime>
+    <kelime>
+        <ipucu>Yemekleri pişirmek için kullanılan mutfak aleti.</ipucu>
+        <cevap>tencere</cevap>
+    </kelime>
+    <kelime>
+        <ipucu>Elektrik olmadan çalışan taşınabilir ışık kaynağı.</ipucu>
+        <cevap>fener</cevap>
+    </kelime>
+    <kelime>
+        <ipucu>Gökyüzündeki en parlak yıldız.</ipucu>
+        <cevap>günes</cevap>
+    </kelime>
+    <kelime>
+        <ipucu>Kedilerin en sevdiği içecek.</ipucu>
+        <cevap>süt</cevap>
+    </kelime>
+    <kelime>
+        <ipucu>Yılın en kısa ayı.</ipucu>
+        <cevap>şubat</cevap>
+    </kelime>
+    <kelime>
+        <ipucu>Kalemle yazmak için kullanılan yüzey.</ipucu>
+        <cevap>defter</cevap>
+    </kelime>
+    <kelime>
+        <ipucu>Gökyüzünde uçar, kanatları vardır.</ipucu>
+        <cevap>kuş</cevap>
+    </kelime>
+    <kelime>
+        <ipucu>Rengi genellikle yeşil olan, salatada yenir.</ipucu>
+        <cevap>marul</cevap>
+    </kelime>
+    <kelime>
+        <ipucu>Uyumak için üzerine yatılır.</ipucu>
+        <cevap>yatak</cevap>
+    </kelime>
+    <kelime>
+        <ipucu>Yılın dört mevsiminden biri, yapraklar dökülür.</ipucu>
+        <cevap>sonbahar</cevap>
+    </kelime>
+</kelimeler>
